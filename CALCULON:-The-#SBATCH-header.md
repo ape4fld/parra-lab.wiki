@@ -4,7 +4,7 @@ When you create a job file (remember, with the .sh extension) the first line of 
 
 This line is followed by multiple #SBATCH header lines, which contain important information and the characteristics of your job. Below is a description of the most used #SBATCH flags, but you can check out the UTM HPC Cluster website too (https://wiki.utm.utoronto.ca/pages/viewpage.action?pageId=22183950).
 
-`#SBATCH --partition=general`  -> you will always want to include this line in the Calculon cluster, to specify the partition to use (it is always equal to 'general').
+`#SBATCH --partition=generalq`  -> you will always want to include this line in the Calculon cluster, to specify the partition to use (it is always equal to 'general').
 
 `#SBATCH --time=1-12:30:00`  -> this flag is for the time you will allow the job to run for. In this case I am choosing to run it for a maximum of 1 day, 12 hours and 30 minutes. If it is less than 24 hours, you can also just type: 23:59:00. The maximum time for a job is 5 days.
 
