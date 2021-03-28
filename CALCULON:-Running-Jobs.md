@@ -17,6 +17,6 @@ The header includes information about time time set for the job, the notificatio
 You can check the status of your jobs by typing on the main node:
 `squeue`
 
-Important:
+**Important:**
 * You can run a maximum of 3 jobs simultaneously, and the maximum time for one job is 5 days. 
 * The max cores per job is 20, and the max RAM per job is 20G.
