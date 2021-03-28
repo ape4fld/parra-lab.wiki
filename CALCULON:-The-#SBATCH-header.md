@@ -2,7 +2,7 @@ When you create a job file (remember, with the .sh extension) the first line of 
 
 `#!/bin/bash`
 
-This line is followed by multiple #SBATCH header lines, which contain important information and the characteristics of your job. Below is a description of the most used #SBATCH flags, but you can check out the UTM HPC Cluster website too.
+This line is followed by multiple #SBATCH header lines, which contain important information and the characteristics of your job. Below is a description of the most used #SBATCH flags, but you can check out the UTM HPC Cluster website too (https://wiki.utm.utoronto.ca/pages/viewpage.action?pageId=22183950).
 
 `#SBATCH --partition=general`  -> you will always want to include this line in the Calculon cluster, to specify the partition to use (it is always equal to 'general').
 
@@ -23,3 +23,7 @@ This line is followed by multiple #SBATCH header lines, which contain important 
 `#SBATCH --error=/scratch/utorid/myjob.err`  -> the path and name of file where the error output of your job will be stored (should be empty if there were no errors!).
 
 `#SBATCH --array=1-22`  -> this is optional, only if you are using an array job. This is very useful to run jobs in parallel for several files that only change by a character or number. This is very helpful if you have one file per chromosome and want to run the same program/command for all chromosomes. You will replace the number in your file by a new variable named `$SLURM_ARRAY_TASK_ID`, which in this case will assign numbers from 1 until 22. You can check out the scripts for running SNPTEST, if interested.
+
+**Important:**
+
+If you have questions about your script or anything related to run jobs, you can always submit a ticket through the UTM IT service and they will help you out!
